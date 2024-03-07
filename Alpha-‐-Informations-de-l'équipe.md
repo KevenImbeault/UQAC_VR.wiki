@@ -4,7 +4,11 @@ _Présentez-vous, vos expériences et intérêts en lien avec l'informatique spa
 
 # Contributions passés
 
-_Informez (restez concis) sur vos contributions à ce projet jusqu'à la version alpha_
+_Informez (restez concis) sur vos contributions à ce projet jusqu'à la version alpha_  
+**Keven** : 
+* Ajout des portails et des scripts pour permettre le transport d'objets dans les portails.  
+* Ajout des lasers, des récepteurs de laser pour une utilisation future et des cubes qui permettent de lancer de laser dans une autre direction.  
+
 
 # Contributions future
 
